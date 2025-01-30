@@ -1,0 +1,3 @@
+From section 4 of https://github.com/bborsari/epigenomics_uvic/wiki/4.-EN%E2%80%90TEx-ATAC%E2%80%90seq-data:-downstream-analyses, you should have obtained a set of ATAC-seq peaks in stomach and sigmoid_colon that lie outside gene coordinates.
+
+<pre><code>python ../bin/get.distance.py -h</code></pre>
